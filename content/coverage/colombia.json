@@ -1,0 +1,52 @@
+[
+    {
+        "city": "Bogotá",
+        "department": "Cundinamarca",
+        "active": true
+    },
+    {
+        "city": "Medellín",
+        "department": "Antioquia",
+        "active": true
+    },
+    {
+        "city": "Cali",
+        "department": "Valle del Cauca",
+        "active": true
+    },
+    {
+        "city": "Barranquilla",
+        "department": "Atlántico",
+        "active": true
+    },
+    {
+        "city": "Cartagena",
+        "department": "Bolívar",
+        "active": true
+    },
+    {
+        "city": "Bucaramanga",
+        "department": "Santander",
+        "active": true
+    },
+    {
+        "city": "Pereira",
+        "department": "Risaralda",
+        "active": true
+    },
+    {
+        "city": "Santa Marta",
+        "department": "Magdalena",
+        "active": true
+    },
+    {
+        "city": "Ibagué",
+        "department": "Tolima",
+        "active": true
+    },
+    {
+        "city": "Cúcuta",
+        "department": "Norte de Santander",
+        "active": true
+    }
+]
